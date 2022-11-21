@@ -1,1 +1,1 @@
-![SpotifyDB](https://user-images.githubusercontent.com/105993056/203176347-a79e0355-d72e-424a-9b25-062524347c54.png)
+![SpotifyDB (2)](https://user-images.githubusercontent.com/105993056/203176818-09203dec-b3be-4187-8850-4670957fbc91.png)
