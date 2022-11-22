@@ -26,12 +26,11 @@
 * At any time a user may unfollow a playlist, removing it from their playlist list
 * Logged out users do not have access to this feature
 
-## 5. Search
+## 5. User Song Likes
 
-* All users can use the search functionality to look for songs, albums, and playlists by name
-* Only logged in users can do anything with those results such as like, follow, and music playback
-  * Logged out users can still click into playlists and albums to see their data
-
+* Only logged in users can like music and those songs will show up in their liked music tab
+* You can unlike a song to "delete" it from your liked song playlist
+ 
 ## 6. Audio Playback
 
 * Audio playback is only allowed for logged in users
@@ -39,6 +38,12 @@
 * Logged out users do not have access to this feature
 
 # Bonus Features
+
+## Search
+
+* All users can use the search functionality to look for songs, albums, and playlists by name
+* Only logged in users can do anything with those results such as like, follow, and music playback
+  * Logged out users can still click into playlists and albums to see their data
 
 ## Radio
 
