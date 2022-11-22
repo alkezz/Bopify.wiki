@@ -37,3 +37,15 @@
 * Audio playback is only allowed for logged in users
   * Audio playback will be "continuous" as in, navigating to different pages will continue playback
 * Logged out users do not have access to this feature
+
+# Bonus Features
+
+## Radio
+
+* Logged in users can access a radio of songs within the same genre or mood
+  * Radio will be continuous play as well
+
+## Explore Page
+
+* Logged in and logged out users can see a page that will show different genres and moods with curated playlists
+  * Only logged in users can listen to the content
